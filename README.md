@@ -1,12 +1,20 @@
 <h1 align="center">Hi, I'm Muhammad Bilal 👋</h1>
 
 <p align="center">
-  <strong>BS Computer Science Student @ NUST Balochistan Campus, Quetta</strong><br/>
-  Also known as <code>m.bilalkhan20006</code> &middot; <a href="https://mbilalkhan20006.github.io/">mbilalkhan20006.github.io</a><br/>
+  <strong>BS Computer Science Student @ NUST</strong><br/>
+  Handle: <code>m.bilalkhan20006</code> &middot;
+  <a href="https://mbilalkhan20006.github.io/">Portfolio</a> &middot;
+  <a href="https://www.linkedin.com/in/mbilalkhan20006/">LinkedIn</a><br/>
   Building practical desktop tools, systems in C++, and interactive apps in Python — documented semester by semester.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mbilalkhan20006/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — mbilalkhan20006" />
+  </a>
+  <a href="https://mbilalkhan20006.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-1a1b26?style=for-the-badge&logo=githubpages&logoColor=7aa2f7" alt="Portfolio — mbilalkhan20006.github.io" />
+  </a>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pygame-228B22?style=for-the-badge&logo=python&logoColor=white" alt="Pygame" />
@@ -33,9 +41,9 @@
 
 | Project | Course | Tech Stack | Highlights |
 | --- | --- | --- | --- |
-| [**ColdNet v2.3 — Cold Chain Vaccine Depot**](https://github.com/mbilalkhan20006/Cold-Chain-Vaccine-Depot) | CS-110 FOCP (Semester Project) | `C++` · `HTML` | 12-module vaccine logistics & cold-chain depot manager for Quetta & 5 BHUs featuring dynamic memory, wildcard search, recursive cold-box packing & TSP route planning, undo/audit stack, and an interactive 18-slide HTML presentation. |
+| [**ColdNet v2.3 — Cold Chain Vaccine Depot**](https://github.com/mbilalkhan20006/Cold-Chain-Vaccine-Depot) | CS-110 FOCP (Semester Project) | `C++` · `HTML` | 12-module vaccine logistics & cold-chain depot manager for regional depots & 5 BHUs featuring dynamic memory, wildcard search, recursive cold-box packing & TSP route planning, undo/audit stack, and an interactive 18-slide HTML presentation. |
 | [**Flappy Space**](https://github.com/mbilalkhan20006/Flappy-Space) | CS-117 ICT (Semester Project) | `Python` · `Pygame-CE` | Modular space arcade game with fixed-timestep (`120 Hz`) physics, procedural pixel art & sound effects, star-powered shield mechanic, interactive HTML presentation, and 18 automated unit tests. |
-| [**KAREZ-26: Water for the Quetta Valley**](https://github.com/mbilalkhan20006/KAREZ-26-600757) | CS-110 FOCP (Assignment 3) | `C++` · `HTML` | Quetta Karez water distribution simulation with structured run logs and printable HTML reports. |
+| [**KAREZ-26 — Water Distribution Simulation**](https://github.com/mbilalkhan20006/KAREZ-26-600757) | CS-110 FOCP (Assignment 3) | `C++` · `HTML` | C++ water channel distribution simulation with structured run logs and printable HTML reports. |
 | [**C++ Console Mini-Projects**](https://github.com/mbilalkhan20006/Semester-1-CPP-Mini-Projects) | CS-110 Practice | `C++` | Standalone console apps built while mastering C++ fundamentals: **Banking System** & **Number Guessing Game**. |
 
 </details>
@@ -52,7 +60,7 @@
 <summary><strong>📚 Future Semesters (Semesters 3 – 8)</strong></summary>
 <br/>
 
-> *This portfolio grows every semester across my BS Computer Science degree at NUST Balochistan Campus.*
+> *This portfolio grows every semester across my BS Computer Science degree at NUST.*
 
 </details>
 
