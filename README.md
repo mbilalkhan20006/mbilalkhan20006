@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong>BS Computer Science Student @ NUST Balochistan Campus, Quetta</strong><br/>
+  Also known as <code>m.bilalkhan20006</code> &middot; <a href="https://mbilalkhan20006.github.io/">mbilalkhan20006.github.io</a><br/>
   Building practical desktop tools, systems in C++, and interactive apps in Python — documented semester by semester.
 </p>
 
